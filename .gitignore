@@ -1,0 +1,13 @@
+# OS ki faltu files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Logs
+*.log
+
+# Secrets kabhi commit nahi karna
+.env
+*.pem
