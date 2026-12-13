@@ -11,3 +11,10 @@ Thumbs.db
 # Secrets kabhi commit nahi karna
 .env
 *.pem
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log

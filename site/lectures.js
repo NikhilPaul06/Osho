@@ -12,7 +12,7 @@ window.CATEGORIES = [
     lectures: [{ id: "spotify", title: "Ashtavakra Mahageeta (Spotify)" }]
   },
   {
-    key: "dhyan", emoji: "🧘", name: "Dhyan", nameHi: "ध्यान",
+    key: "dhyaan", emoji: "🧘", name: "Dhyan", nameHi: "ध्यान",
     desc: "Meditation, awareness and the art of watching.",
     lectures: [
       { id: "2_3st3f-DJ8", title: "Meditation: The Most Valuable Contribution the East Has Made" },
