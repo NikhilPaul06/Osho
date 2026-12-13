@@ -108,12 +108,6 @@ terraform destroy                        # delete everything
 | Project in VS Code | ![](docs/screenshots/05-vscode.png) |
 | Commit history | ![](docs/screenshots/06-commits.png) |
 
----|
-| Jenkins pipeline, all stages green | ![](docs/screenshots/02-jenkins-stages.png) |
-| Build triggered by GitHub push | ![](docs/screenshots/03-github-push-build.png) |
-| Azure resources created by Terraform | ![](docs/screenshots/04-azure-rg.png) |
-| Build history (red → green) | ![](docs/screenshots/05-build-trend.png) |
-
 ---
 
 ## 🧠 What I learned (real problems I hit)
